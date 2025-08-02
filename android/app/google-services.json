@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310015536434",
+    "project_id": "learn-fusion-app",
+    "storage_bucket": "learn-fusion-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310015536434:android:d0aff660ad838c0b783b2b",
+        "android_client_info": {
+          "package_name": "com.learnfusionapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZPFDOAPsCSEJfpr6JMnPSqC1kv85kBL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
